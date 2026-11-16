@@ -1,0 +1,14 @@
+# Python virtual environments
+.venv/
+metabarcoding-workbench/.venv/
+
+# Python cache and VS Code
+**/__pycache__/
+.vscode/
+
+# Large reference databases
+metabarcoding-workbench/references/
+
+
+notes/
+references/

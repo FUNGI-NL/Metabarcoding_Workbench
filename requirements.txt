@@ -1,0 +1,7 @@
+streamlit
+biopython
+scikit-learn
+matplotlib
+pandas
+requests
+PyYAML

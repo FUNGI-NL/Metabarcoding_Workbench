@@ -1,0 +1,15 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.idea/
+.vscode/
+.DS_Store
+
+# Avoid copying local runtime data into the image
+data/
+results/
+my_fastq/
+dnabarcoder_input/
