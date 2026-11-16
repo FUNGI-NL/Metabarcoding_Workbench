@@ -1,15 +1,35 @@
 
+# Python environments
 .venv/
 venv/
+env/
+
+# Python cache
 __pycache__/
 *.pyc
-.git/
-.idea/
-.vscode/
-.DS_Store
+*.pyo
 
-# Avoid copying local runtime data into the image
-data/
+# Git
+.git/
+.gitignore
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Previous Docker exports
+*.tar
+*.tar.gz
+
+# Temporary analysis outputs
+data/filtered/
 results/
-my_fastq/
 dnabarcoder_input/

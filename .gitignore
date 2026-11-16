@@ -1,18 +1,67 @@
-# Python virtual environment
+
+# Python environments
 .venv/
 venv/
-ENV/
+env/
 
-# VS Code workspace settings
-.vscode/
-
-# Local R environment installations or user libraries
-R/
-
-# Local runtime inputs, outputs, or temporary directories
-dnabarcoder_input/
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 
-# Big files
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Analysis outputs
+results/
+data/filtered/
+dnabarcoder_input/
+
+# Local input data
+my_fastq/
+
+# Docker exports
+*.tar
+*.tar.gz
+
+# Local secrets
+.env
+
+# UNITE reference databases
 references/
+
+# Generated BLAST databases
+*.blastdb.*
+*.nhr
+*.nin
+*.nsq
+*.ndb
+*.njs
+*.not
+*.ntf
+*.nto
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Analysis outputs
+results/
+data/filtered/
+dnabarcoder_input/
+my_fastq/
+
+# Temporary files
+*.log
+*.tmp
+.env
