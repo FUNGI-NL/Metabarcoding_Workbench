@@ -1,14 +1,18 @@
-# Python virtual environments
+# Python virtual environment
 .venv/
-metabarcoding-workbench/.venv/
+venv/
+ENV/
 
-# Python cache and VS Code
-**/__pycache__/
+# VS Code workspace settings
 .vscode/
 
-# Large reference databases
-metabarcoding-workbench/references/
+# Local R environment installations or user libraries
+R/
 
+# Local runtime inputs, outputs, or temporary directories
+dnabarcoder_input/
+__pycache__/
+*.pyc
 
-notes/
+# Big files
 references/
