@@ -246,13 +246,13 @@ if nav_page == "Workbench":
 
                 bioproject = st.text_input(
                     "NCBI BioProject ID",
-                    value="PRJNA934949"
+                    value="PRJNA377530"
                 )
 
                 limit = st.number_input(
                     "Sample limit",
                     min_value=1,
-                    value=10
+                    value=3
                 )
 
                 local_fastq_dir = "my_fastq"
@@ -265,7 +265,7 @@ if nav_page == "Workbench":
                 )
 
                 bioproject = ""
-                limit = 10
+                limit = 3
 
 
         # ---------------------------------------------------------------------
