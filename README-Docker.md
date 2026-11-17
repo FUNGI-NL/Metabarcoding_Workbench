@@ -14,7 +14,7 @@ The Metabarcoding Workbench is a Docker-based application for fungal ITS metabar
 Open a terminal and run:
 
 ```bash
-docker pull YOUR_USERNAME/metabarcoding-workbench:1.0
+docker pull theofili/metabarcoding-workbench:1.0
 ```
 
 **2. Create folders for your data and results**
@@ -36,7 +36,7 @@ docker run -d \
   -v "${PWD}/results:/app/results" \
   -v "${PWD}/dnabarcoder_input:/app/dnabarcoder_input" \
   -v "${PWD}/my_fastq:/app/my_fastq" \
-  YOUR_USERNAME/metabarcoding-workbench:1.0
+  theofili/metabarcoding-workbench:1.0
 ```
 
 **4. Open the workbench**
@@ -63,4 +63,4 @@ Your mounted input and output folders remain on your computer when the container
 
 Report installation problems or pipeline errors to the project maintainer.
 
-GitHub repository: YOUR_GITHUB_REPOSITORY_URL
+GitHub repository: https://github.com/FUNGI-NL/Metabarcoding_Workbench.git
