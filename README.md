@@ -1,9 +1,7 @@
 # Metabarcoding Workbench — Installation Guide
 
-
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 [![Docker](https://img.shields.io/badge/Docker-supported-blue?logo=docker)](https://www.docker.com/)   
-
 The Metabarcoding Workbench is a Docker-based application for fungal ITS metabarcoding analysis.
 
 ## Requirements
@@ -48,7 +46,6 @@ docker run -d \
 Open your browser:
 
 http://localhost:8501
-
 
 ## **Demo Dataset**
 
