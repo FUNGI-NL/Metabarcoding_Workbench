@@ -57,6 +57,7 @@ __pycache__/
 
 # Analysis outputs
 results/
+data/fastq/
 data/filtered/
 dnabarcoder_input/
 my_fastq/
@@ -66,5 +67,6 @@ my_fastq/
 *.tmp
 .env
 
+dnabarcoder/
 
 setup.ps1
