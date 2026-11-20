@@ -1,5 +1,9 @@
 # Metabarcoding Workbench — Installation Guide
 
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
+[![Docker](https://img.shields.io/badge/Docker-supported-blue?logo=docker)](https://www.docker.com/)
+[![GitHub stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY)](https://github.com/USERNAME/REPOSITORY)
+[![License](https://img.shields.io/github/license/USERNAME/REPOSITORY)](LICENSE)
 The Metabarcoding Workbench is a Docker-based application for fungal ITS metabarcoding analysis.
 
 ## Requirements
