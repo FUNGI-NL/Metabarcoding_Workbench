@@ -63,5 +63,3 @@ The dataset is derived from BioProject `PRJNA377530`:
 ## Support
 
 Report installation problems or pipeline errors to the project maintainer.
-
-GitHub repository: https://github.com/FUNGI-NL/Metabarcoding_Workbench.git
