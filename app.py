@@ -124,7 +124,7 @@ if nav_page == "Documentation":
     st.markdown("---")
 
     doc_files_map = {
-        "Installation": "docs/installation.md",
+        #"Installation": "docs/installation.md",
         "1. Input Data": "docs/01_input_data.md",
         "2. Denoising": "docs/02_denoising.md",
         "3. Taxonomy": "docs/03_taxonomy.md",
@@ -279,7 +279,7 @@ if nav_page == "Workbench":
             region = st.selectbox(
                 "ITS region",
                 ["its1", "its2", "its"],
-                index=1,
+                index=0,
                 format_func=lambda x: x.upper()
             )
 

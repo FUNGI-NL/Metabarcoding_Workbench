@@ -1,0 +1,812 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.1/context",
+  "@graph": [
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.1"
+      },
+      "about": {
+        "@id": "./"
+      }
+    },
+    {
+      "@id": "./",
+      "@type": "Dataset",
+      "name": "Demo_001",
+      "description": "This is a demo:)",
+      "datePublished": "2026-11-19T12:00:29.434384+00:00",
+      "hasPart": [
+        {
+          "@id": "#study"
+        },
+        {
+          "@id": "#run-20261118_084539_759402"
+        },
+        {
+          "@id": "#input-SRR5314345_1.fastq.gz-0"
+        },
+        {
+          "@id": "#input-SRR5314345_2.fastq.gz-1"
+        },
+        {
+          "@id": "#input-SRR5314346_1.fastq.gz-2"
+        },
+        {
+          "@id": "#input-SRR5314346_2.fastq.gz-3"
+        },
+        {
+          "@id": "#input-SRR5314356_1.fastq.gz-4"
+        },
+        {
+          "@id": "#input-SRR5314356_2.fastq.gz-5"
+        },
+        {
+          "@id": "#output-asv_table.tsv-0"
+        },
+        {
+          "@id": "#output-read_tracking.tsv-1"
+        },
+        {
+          "@id": "#output-seqtab_nochim.rds-2"
+        },
+        {
+          "@id": "#output-asvs.fasta-3"
+        }
+      ]
+    },
+    {
+      "@id": "#study",
+      "@type": "Dataset",
+      "name": "Demo_001",
+      "description": "This is a demo:)"
+    },
+    {
+      "@id": "#institution",
+      "@type": "Organization",
+      "name": "Westerdijk"
+    },
+    {
+      "@id": "#researcher",
+      "@type": "Person",
+      "name": "Theofili",
+      "affiliation": {
+        "@id": "#institution"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Department",
+          "value": "BioBank"
+        }
+      ]
+    },
+    {
+      "@id": "#run-20261118_084539_759402",
+      "@type": "CreateAction",
+      "name": "Metabarcoding analysis run 20261118_084539_759402",
+      "actionStatus": "CompletedActionStatus",
+      "startTime": "2026-11-18T08:45:40+00:00",
+      "endTime": "2026-11-18T08:48:49+00:00",
+      "agent": {
+        "@id": "#researcher"
+      },
+      "object": [
+        {
+          "@id": "#study"
+        },
+        {
+          "@id": "#input-SRR5314345_1.fastq.gz-0"
+        },
+        {
+          "@id": "#input-SRR5314345_2.fastq.gz-1"
+        },
+        {
+          "@id": "#input-SRR5314346_1.fastq.gz-2"
+        },
+        {
+          "@id": "#input-SRR5314346_2.fastq.gz-3"
+        },
+        {
+          "@id": "#input-SRR5314356_1.fastq.gz-4"
+        },
+        {
+          "@id": "#input-SRR5314356_2.fastq.gz-5"
+        }
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Run identifier",
+          "value": "20261118_084539_759402"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Run status",
+          "value": "completed"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Operating system",
+          "value": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Python interpreter version",
+          "value": "3.10.22"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Manifest schema version",
+          "value": "1.0"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Interpreter version",
+          "value": "0.1.0"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Source manifest",
+          "value": "D:\\WI-Project_v1\\metabarcoding-workbench\\results\\20261118_084539_759402\\run_manifest.yaml"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Selected configuration",
+          "value": {
+            "denoiser": "dada2",
+            "threads": 1,
+            "maxN": 0,
+            "maxEE": [
+              2,
+              2
+            ],
+            "truncQ": 2,
+            "rm_phix": true,
+            "min_overlap": 20,
+            "multithread": false
+          }
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded actual settings",
+          "value": {
+            "denoiser": "dada2",
+            "threads": 1,
+            "maxN": 0,
+            "maxEE": [
+              2,
+              2
+            ],
+            "truncQ": 2,
+            "rm_phix": true,
+            "min_overlap": 20,
+            "multithread": false
+          }
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Actual settings independently verified",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Configuration verification note",
+          "value": "The manifest records actual_settings, but the current application assigns the selected configuration to that field. Independent verification is not established."
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Execution errors",
+          "value": []
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Execution warnings",
+          "value": []
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Input files total",
+          "value": 6
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Input files verified",
+          "value": 0
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Output files total",
+          "value": 4
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Output files verified",
+          "value": 0
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Quality assessment issues",
+          "value": [
+            {
+              "severity": "info",
+              "field": "input.SRR5314345_1.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "info",
+              "field": "input.SRR5314345_2.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "info",
+              "field": "input.SRR5314346_1.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "info",
+              "field": "input.SRR5314346_2.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "info",
+              "field": "input.SRR5314356_1.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "info",
+              "field": "input.SRR5314356_2.fastq.gz",
+              "issue": "File integrity status: file_missing"
+            },
+            {
+              "severity": "warning",
+              "field": "output.asv_table.tsv",
+              "issue": "File integrity status: checksum_mismatch"
+            },
+            {
+              "severity": "warning",
+              "field": "output.read_tracking.tsv",
+              "issue": "File integrity status: checksum_mismatch"
+            },
+            {
+              "severity": "warning",
+              "field": "output.seqtab_nochim.rds",
+              "issue": "File integrity status: checksum_mismatch"
+            },
+            {
+              "severity": "warning",
+              "field": "output.asvs.fasta",
+              "issue": "File integrity status: checksum_mismatch"
+            }
+          ]
+        }
+      ],
+      "instrument": [
+        {
+          "@id": "#software-python-PyYAML"
+        },
+        {
+          "@id": "#software-python-biopython"
+        },
+        {
+          "@id": "#software-python-numpy"
+        },
+        {
+          "@id": "#software-python-pandas"
+        },
+        {
+          "@id": "#software-python-streamlit"
+        },
+        {
+          "@id": "#software-r"
+        },
+        {
+          "@id": "#software-r-Biostrings"
+        },
+        {
+          "@id": "#software-r-ShortRead"
+        },
+        {
+          "@id": "#software-r-dada2"
+        }
+      ],
+      "result": [
+        {
+          "@id": "#output-asv_table.tsv-0"
+        },
+        {
+          "@id": "#output-read_tracking.tsv-1"
+        },
+        {
+          "@id": "#output-seqtab_nochim.rds-2"
+        },
+        {
+          "@id": "#output-asvs.fasta-3"
+        }
+      ]
+    },
+    {
+      "@id": "#software-python-PyYAML",
+      "@type": "SoftwareApplication",
+      "name": "PyYAML",
+      "softwareVersion": "6.0.3",
+      "applicationCategory": "Python package"
+    },
+    {
+      "@id": "#software-python-biopython",
+      "@type": "SoftwareApplication",
+      "name": "biopython",
+      "softwareVersion": "1.88",
+      "applicationCategory": "Python package"
+    },
+    {
+      "@id": "#software-python-numpy",
+      "@type": "SoftwareApplication",
+      "name": "numpy",
+      "softwareVersion": "2.2.6",
+      "applicationCategory": "Python package"
+    },
+    {
+      "@id": "#software-python-pandas",
+      "@type": "SoftwareApplication",
+      "name": "pandas",
+      "softwareVersion": "2.3.3",
+      "applicationCategory": "Python package"
+    },
+    {
+      "@id": "#software-python-streamlit",
+      "@type": "SoftwareApplication",
+      "name": "streamlit",
+      "softwareVersion": "1.65.0",
+      "applicationCategory": "Python package"
+    },
+    {
+      "@id": "#software-r",
+      "@type": "SoftwareApplication",
+      "name": "R",
+      "softwareVersion": "R version 4.5.0 (2025-04-11)"
+    },
+    {
+      "@id": "#software-r-Biostrings",
+      "@type": "SoftwareApplication",
+      "name": "Biostrings",
+      "softwareVersion": "2.78.0",
+      "applicationCategory": "R package"
+    },
+    {
+      "@id": "#software-r-ShortRead",
+      "@type": "SoftwareApplication",
+      "name": "ShortRead",
+      "softwareVersion": "1.68.0",
+      "applicationCategory": "R package"
+    },
+    {
+      "@id": "#software-r-dada2",
+      "@type": "SoftwareApplication",
+      "name": "dada2",
+      "softwareVersion": "1.38.0",
+      "applicationCategory": "R package"
+    },
+    {
+      "@id": "#input-SRR5314345_1.fastq.gz-0",
+      "@type": "File",
+      "name": "SRR5314345_1.fastq.gz",
+      "identifier": "data/fastq/SRR5314345_1.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "850aaedce06bc85414ed5598187935a306fa602dcc1fb29d204a2481f4a9eff4"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 1444000
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#input-SRR5314345_2.fastq.gz-1",
+      "@type": "File",
+      "name": "SRR5314345_2.fastq.gz",
+      "identifier": "data/fastq/SRR5314345_2.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "57494aa27b451637e23cee97ac47aacb8c8230d52ad6af901511a396ac5c4935"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 1817808
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#input-SRR5314346_1.fastq.gz-2",
+      "@type": "File",
+      "name": "SRR5314346_1.fastq.gz",
+      "identifier": "data/fastq/SRR5314346_1.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "e71845d9919eeb85cebd25df00812244bd08d190916736b1a7c4715269930a8b"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 2949882
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#input-SRR5314346_2.fastq.gz-3",
+      "@type": "File",
+      "name": "SRR5314346_2.fastq.gz",
+      "identifier": "data/fastq/SRR5314346_2.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "c9c2744d079bdd94f46cb90ef265ddcdc533d18817703bce89ee1fc27a0dcbd4"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 3049717
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#input-SRR5314356_1.fastq.gz-4",
+      "@type": "File",
+      "name": "SRR5314356_1.fastq.gz",
+      "identifier": "data/fastq/SRR5314356_1.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "1de8f6f6d63da2e5afeb50fca5d9d6abc766632a552d61da8853ca073b2b45a7"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 2526482
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#input-SRR5314356_2.fastq.gz-5",
+      "@type": "File",
+      "name": "SRR5314356_2.fastq.gz",
+      "identifier": "data/fastq/SRR5314356_2.fastq.gz",
+      "description": "Input file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "file_missing"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "35534f00ad85ccf4a2520a694df6c271cb38db277befacbf9dad2643f980edf9"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 3213984
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#output-asv_table.tsv-0",
+      "@type": "File",
+      "name": "asv_table.tsv",
+      "identifier": "results/asv_table.tsv",
+      "description": "Output file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "checksum_mismatch"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "167aeae5bf2338a4c5ab1a27fbe46f63593e128ed0f15d8aa2d52630fae10415"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current SHA-256",
+          "value": "85330b8357e7ba27996ee3ffc3887dafee9cfe24eb96a9e58eea36c2b3e98ad6"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 9065
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current size in bytes",
+          "value": 38926
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "SHA-256 matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File size matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#output-read_tracking.tsv-1",
+      "@type": "File",
+      "name": "read_tracking.tsv",
+      "identifier": "results/read_tracking.tsv",
+      "description": "Output file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "checksum_mismatch"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "cefe1c2f89cd67c0bc3b48b5f61f3f696348888744156b1545422252953f0b45"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current SHA-256",
+          "value": "df808a5e4a1969455cc1cd5f952a9e2e0531a49363cd98e0fbbaafb6d64b1977"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 192
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current size in bytes",
+          "value": 194
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "SHA-256 matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File size matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#output-seqtab_nochim.rds-2",
+      "@type": "File",
+      "name": "seqtab_nochim.rds",
+      "identifier": "results/seqtab_nochim.rds",
+      "description": "Output file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "checksum_mismatch"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "ffc803b5922973ea3d6e39da4cd581206d461ae7a06b2541521956bccc2df8fa"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current SHA-256",
+          "value": "7c0e87e61778de2046a9c90bceb2b09d80f7f66fefb3f8ad96c00c5ffd4b8c71"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 1410
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current size in bytes",
+          "value": 3537
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "SHA-256 matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File size matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    },
+    {
+      "@id": "#output-asvs.fasta-3",
+      "@type": "File",
+      "name": "asvs.fasta",
+      "identifier": "dnabarcoder_input/asvs.fasta",
+      "description": "Output file referenced by analysis run 20261118_084539_759402. The file is not included in this metadata-only crate.",
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Integrity status",
+          "value": "checksum_mismatch"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded SHA-256",
+          "value": "376082ba496f17ad0dbb8612bb5c6062d5724085d078524623c4f3ed96e5c9ce"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current SHA-256",
+          "value": "0d3285df03a97b451b42373ed92f856c90797016797b31fa0f83974f5d26b860"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Recorded size in bytes",
+          "value": 8904
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Current size in bytes",
+          "value": 39111
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File found during verification",
+          "value": true
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "SHA-256 matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "File size matches recorded value",
+          "value": false
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Crate inclusion",
+          "value": "Not included; metadata reference only"
+        }
+      ]
+    }
+  ]
+}
